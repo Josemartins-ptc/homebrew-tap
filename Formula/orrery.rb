@@ -3,23 +3,23 @@
 class Orrery < Formula
   desc "Native panel showing your Claude Code instances, agents and prompts"
   homepage "https://github.com/Josemartins-ptc/homebrew-tap"
-  version "0.3.5"
+  version "0.3.6"
 
   on_macos do
     on_arm do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/v#{version}/orrery-aarch64-apple-darwin.tar.gz"
-      sha256 "bbd088d0d97d74aa9f2fa64f95fcf20001ccc748d13793ef440270adb1723557"
+      sha256 "148e809fde511849ace8b708be62620b7a73ea6e92e17d6a024520fb39bc9905"
     end
     on_intel do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/v#{version}/orrery-x86_64-apple-darwin.tar.gz"
-      sha256 "8d2d95347c55c19fdef6a6f4ffdba742d7dcbd14ebda19d64baa8fef5040c6d6"
+      sha256 "22d6478546cd5efd9fb56a456a0863707dc038ec74b8173f1717bc3c004cb2fc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/v#{version}/orrery-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4111c3abe770fc99c85b12b04a8f4815ececab62d1dbdf6640620dd97303961e"
+      sha256 "c1867a5d9d2d25dc90f2b6767fdcf9b98c83451400870897980818bb18031e56"
     end
   end
 
