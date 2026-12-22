@@ -2,7 +2,7 @@
 
 Real terminals that you arrange freely, in one native app. Each one knows about the
 [Claude Code](https://claude.com/claude-code) session running in it: what Claude is doing, what was said, which
-agents it started and which files it changed. Current version: **0.1.0**.
+agents it started and which files it changed. Workspaces keep the folders you work on together. Current version: **0.2.0**.
 
 <!-- Written by each release of Atelier, from packaging/tap/Atelier.md.in in its repository. -->
 
