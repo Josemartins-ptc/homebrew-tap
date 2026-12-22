@@ -1,0 +1,53 @@
+# Atelier
+
+Real terminals that you arrange freely, in one native app. Each one knows about the
+[Claude Code](https://claude.com/claude-code) session running in it: what Claude is doing, what was said, which
+agents it started and which files it changed. Current version: **0.1.0**.
+
+<!-- Written by each release of Atelier, from packaging/tap/Atelier.md.in in its repository. -->
+
+## Install
+
+With [Homebrew](https://brew.sh), on a Mac (Apple or Intel) or on Linux (x86_64):
+
+```sh
+brew install josemartins-ptc/tap/atelier
+```
+
+> The Linux version is new: it is built and tested automatically, but has had little use on a real desktop.
+
+## First start
+
+```sh
+atelier
+```
+
+1. The first start adds Atelier to your applications: `Atelier.app` in the `Applications` folder of your home
+   folder, or an entry in the applications menu on Linux. From then on, open it from there. On a Mac,
+   notifications work only when it is opened that way.
+2. Open **Settings** and press **Connect** under **Claude Code**. This adds hooks to Claude Code's
+   `settings.json`, after making a backup. Your other hooks stay as they are.
+3. Start Claude in an Atelier terminal. Sessions that were already open have to be started again.
+
+## Update
+
+```sh
+brew upgrade josemartins-ptc/tap/atelier
+```
+
+Then quit Atelier and open it again. Atelier asks GitHub once a day for the newest version, and tells you when
+there is one. You can turn this off in Settings.
+
+## Uninstall
+
+1. In **Settings**, press **Disconnect** under **Claude Code**.
+2. Quit Atelier, then:
+
+```sh
+brew uninstall josemartins-ptc/tap/atelier
+```
+
+3. Move `Atelier.app` to the Trash. On Linux, delete `~/.local/share/applications/atelier.desktop`.
+
+Your notes and history stay in `~/Library/Application Support/Atelier`, or `~/.local/share/atelier` on Linux.
+Delete that folder to remove them too.
