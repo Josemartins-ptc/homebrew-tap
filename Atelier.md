@@ -2,7 +2,7 @@
 
 Real terminals that you arrange freely, in one native app. Each one knows about the
 [Claude Code](https://claude.com/claude-code) session running in it: what Claude is doing, what was said, which
-agents it started and which files it changed. Workspaces keep the folders you work on together. Current version: **0.2.0**.
+agents it started and which files it changed. Workspaces keep the folders you work on together. Current version: **0.3.0**.
 
 <!-- Written by each release of Atelier, from packaging/tap/Atelier.md.in in its repository. -->
 
@@ -14,12 +14,20 @@ With [Homebrew](https://brew.sh), on a Mac (Apple or Intel) or on Linux (x86_64)
 brew install josemartins-ptc/tap/atelier
 ```
 
+Without Homebrew, on the same computers. On Linux it needs glibc 2.35 or newer, as in Ubuntu 22.04:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Josemartins-ptc/homebrew-tap/main/install-atelier.sh | sh
+```
+
+This checks the download and puts `atelier` and `atelier-hook` in `~/.local/bin`; keep the two together.
+
 > The Linux version is new: it is built and tested automatically, but has had little use on a real desktop.
 
 ## First start
 
 ```sh
-atelier
+atelier      # ~/.local/bin/atelier, if your shell does not find it
 ```
 
 1. The first start adds Atelier to your applications: `Atelier.app` in the `Applications` folder of your home
@@ -35,6 +43,8 @@ atelier
 brew upgrade josemartins-ptc/tap/atelier
 ```
 
+Without Homebrew, run the `curl` line above again.
+
 Then quit Atelier and open it again. Atelier asks GitHub once a day for the newest version, and tells you when
 there is one. You can turn this off in Settings.
 
@@ -45,6 +55,12 @@ there is one. You can turn this off in Settings.
 
 ```sh
 brew uninstall josemartins-ptc/tap/atelier
+```
+
+Without Homebrew:
+
+```sh
+rm ~/.local/bin/atelier ~/.local/bin/atelier-hook ~/.local/bin/.atelier-installed
 ```
 
 3. Move `Atelier.app` to the Trash. On Linux, delete `~/.local/share/applications/atelier.desktop`.
