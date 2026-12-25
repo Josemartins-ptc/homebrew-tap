@@ -1,12 +1,12 @@
 #!/bin/sh
-# Installs Atelier 0.4.0 for this user, or updates it, without Homebrew:
+# Installs Atelier 0.5.0 for this user, or updates it, without Homebrew:
 #   curl -fsSL https://raw.githubusercontent.com/Josemartins-ptc/homebrew-tap/main/install-atelier.sh | sh
 # The programs go into ~/.local/bin.
 # Written by each release of Atelier, from packaging/tap/install-atelier.sh.in in its repository.
 # Change it there, not here.
 set -eu
 
-version=0.4.0
+version=0.5.0
 releases=${ATELIER_RELEASES:-https://github.com/Josemartins-ptc/homebrew-tap/releases/download}
 # Tells Atelier that this script installed it, and which version (INSTALL_MARK in atelier-core).
 mark=.atelier-installed
@@ -24,9 +24,9 @@ sha256() {
 choose() {
     computer="$(uname -s) $(uname -m)"
     case $computer in
-        "Darwin arm64") target=aarch64-apple-darwin checksum=2051f1eeb52e1c893e62b1146ceeba42f9120bb47d010691874417e92ec72a19 ;;
-        "Darwin x86_64") target=x86_64-apple-darwin checksum=ccd8ac20c74f03b99e378a3646b56e08fb6dce0040c96a61973f42a1a45f2097 ;;
-        "Linux x86_64") target=x86_64-unknown-linux-gnu checksum=5319fb254ce5aa0684bbb7f9a8b7ca0cd24f9788122c3af2ba1585af35cc14cc ;;
+        "Darwin arm64") target=aarch64-apple-darwin checksum=23e70496ac6c9531d224191be01d15d7efd23056bbd4f109bac85fbcd5e7ce99 ;;
+        "Darwin x86_64") target=x86_64-apple-darwin checksum=c443df071e65b9906a84c392df0f59051a43b1a48e116b1c89e22250f0d8fcbb ;;
+        "Linux x86_64") target=x86_64-unknown-linux-gnu checksum=289cfea2435431cb756ce8cdcdd1f1264154ddb9cf6c52362fec0b36b11e28b2 ;;
         *) die "there is no Atelier for this computer ($computer)" ;;
     esac
 }

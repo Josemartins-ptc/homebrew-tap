@@ -3,24 +3,24 @@
 class Atelier < Formula
   desc "Terminals you arrange freely, each aware of its Claude Code session"
   homepage "https://github.com/Josemartins-ptc/homebrew-tap/blob/main/Atelier.md"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/atelier-v#{version}/atelier-aarch64-apple-darwin.tar.gz"
-      sha256 "2051f1eeb52e1c893e62b1146ceeba42f9120bb47d010691874417e92ec72a19"
+      sha256 "23e70496ac6c9531d224191be01d15d7efd23056bbd4f109bac85fbcd5e7ce99"
     end
     on_intel do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/atelier-v#{version}/atelier-x86_64-apple-darwin.tar.gz"
-      sha256 "ccd8ac20c74f03b99e378a3646b56e08fb6dce0040c96a61973f42a1a45f2097"
+      sha256 "c443df071e65b9906a84c392df0f59051a43b1a48e116b1c89e22250f0d8fcbb"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Josemartins-ptc/homebrew-tap/releases/download/atelier-v#{version}/atelier-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5319fb254ce5aa0684bbb7f9a8b7ca0cd24f9788122c3af2ba1585af35cc14cc"
+      sha256 "289cfea2435431cb756ce8cdcdd1f1264154ddb9cf6c52362fec0b36b11e28b2"
     end
   end
 
